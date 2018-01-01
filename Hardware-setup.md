@@ -20,3 +20,10 @@ The hardware is based upon the Elegoo Smart Robot Car Kit V2.0 chassis and the R
 
 I also purchased the [[Elegoo Electronic Fun Kit|https://www.amazon.de/gp/product/B01J79YG8G]]. While it is not required for the car itself, I found it very useful for debugging.
 
+# Chassis Assembly
+
+First, follow the [Elegoo assembly guide](https://github.com/kometa-triatlon/roborace_elegoo/wiki/files/Assemble.The.Car.pdf) to put the chassis base together. But bear in mind that you'll need only a small part of what described in the original guide. Use it only to mount the motors and the L298N controlled onto the lower plate, and to mount the battery holder onto the upper one. No ultrasonic sensor, Arduino, line tracking modules, servos needed: We replace it with Raspberry Pi and the camera.
+
+Connect six female to female jumper wires to the L298N inputs. These wires will be connected to the RPi GPIO pins later. Fix the Xbox receiver somewhere on the lower plate: 
+
+[[/images/inside_view.jpg|Lower plate]]
