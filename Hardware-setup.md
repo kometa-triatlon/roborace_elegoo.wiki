@@ -20,6 +20,12 @@ The hardware is based upon the Elegoo Smart Robot Car Kit V2.0 chassis and the R
 
 I also purchased the [[Elegoo Electronic Fun Kit|https://www.amazon.de/gp/product/B01J79YG8G]]. While it is not required for the car itself, I found it very useful for debugging.
 
+NB: this model of a RC car is far from being optimal. If I were building it again, I would not choose a chassis with the differential drive, since it is very slow in turns. Instead, I would use normal turning wheels, something like [[Adeept Smart Car Kit|https://www.amazon.de/Adeept-NRF24L01-Wireless-Robotics-Guidebook/dp/B06XF5J52J]].
+
+Besides that, the powerbank I listed here is too heavy and too powerful for it. Something lighter and cheaper is definitely worth to use.
+
+And, of course, don't forget about [[Donkey|http://docs.donkeycar.com/guide/build_hardware/]].
+
 # Chassis Assembly
 
 First, follow the [Elegoo assembly guide](https://github.com/kometa-triatlon/roborace_elegoo/wiki/files/Assemble.The.Car.pdf) to put the chassis base together. But bear in mind that you'll need only a small part of what described in the original guide. Use it only to mount the motors and the L298N controlled onto the lower plate, and to mount the battery holder onto the upper one. No ultrasonic sensor, Arduino, line tracking modules, servos needed: We replace it with Raspberry Pi and the camera.
