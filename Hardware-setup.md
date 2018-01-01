@@ -27,3 +27,22 @@ First, follow the [Elegoo assembly guide](https://github.com/kometa-triatlon/rob
 Connect six female to female jumper wires to the L298N inputs. These wires will be connected to the RPi GPIO pins later. Fix the Xbox receiver somewhere on the lower plate: 
 
 [[/images/inside_view.jpg|Lower plate]]
+
+Then, fix the RPi at the upper plate:
+[[/images/main_view_noframe.jpg|Upper plate]]
+
+Connect the wires from the L298N motor controller to the RPi GPIO pins as following: 
+
+```
+ENA -> BCM pin 26
+ENB -> 16
+IN1 -> 17
+IN2 -> 27
+IN3 -> 22
+IN4 -> 24
+```
+
+I use the BCM notation, which does not correspond to the physical pin numbering. Thus, BCM pin 26 corresponds to the physical pin 37: https://pinout.xyz/pinout/pin37_gpio26. See [[this webpage|https://pinout.xyz/pinout/]] for the detailed pinout of the Raspberry Pi. You can use another pins, but you'll need to adjust the code of [[xbox-controlled.py|https://github.com/kometa-triatlon/roborace_elegoo/blob/master/xbox-controlled.py]] and [[model-controlled.py|https://github.com/kometa-triatlon/roborace_elegoo/blob/master/model-controlled.py]] then. 
+
+
+Also, do not forget to connect the [[RPi ground pin|https://pinout.xyz/pinout/ground]] to the battery pack ground wire. 
