@@ -46,3 +46,17 @@ I use the BCM notation, which does not correspond to the physical pin numbering.
 
 
 Also, do not forget to connect the [[RPi ground pin|https://pinout.xyz/pinout/ground]] to the battery pack ground wire. 
+
+Now, you're ready to build up the carrier framework for the camera and the power bank:
+
+[[/images/main_view_no_power.jpg|Almost ready]]
+
+[[/images/top_view_no_power.jpg|Almost ready]]
+
+Finally, connect the USB wires to the RPi, stick the wifi adapter in, and you're done:
+
+[[/images/front_view.jpg|Front view]]
+
+[[/images/rear_view.jpg|Rear view]]
+
+[[/images/main_view2.jpg|Main view]]
