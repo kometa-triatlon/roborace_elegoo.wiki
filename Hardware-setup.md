@@ -3,6 +3,7 @@ The hardware is based upon the Elegoo Smart Robot Car Kit V2.0 chassis and the R
 # Components list
 
 * Chassis: [[Elegoo Smart Robot Car Kit|https://www.amazon.de/Elegoo-Baukasten-Ultraschallsensor-Bluetooth-Erwachsene/dp/B07474MMB5/]]. I used v2.0, currently the third version is available.
+
 * Computing unit: [[Raspberry Pi 3 Model B|https://www.amazon.de/gp/product/B01CD5VC92]] with the [[the case|https://www.amazon.de/gp/product/B01DX40YO6]]
 
 * Perception: [[ELP USB Camera with Fisheye lens|https://www.amazon.de/gp/product/B018VJMYJQ/]]
@@ -14,6 +15,8 @@ The hardware is based upon the Elegoo Smart Robot Car Kit V2.0 chassis and the R
 * [[Female to female jumper wire cables|https://www.amazon.de/gp/product/B00WEC1P1K]] to connect the Raspberry Pi to the motors controller
 
 * [[Powerbank|https://www.amazon.de/gp/product/B00F5Q4F0U]] to power up the brain of the system (RPi).
+
+* [[TP-Link USB WiFi adapter|https://www.amazon.de/TP-Link-TL-WN725N-Adapter-150Mbit-geeignet/dp/B008IFXQFU]] for the RPi. The RPi 3 Model B has a built-in WiFi antenna, but I found it unsatisfactory. Besides that, I employed the second adapter to create an on-board wifi access point. 
 
 I also purchased the [[Elegoo Electronic Fun Kit|https://www.amazon.de/gp/product/B01J79YG8G]]. While it is not required for the car itself, I found it very useful for debugging.
 
